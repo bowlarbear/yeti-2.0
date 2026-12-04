@@ -276,3 +276,7 @@ A: Read [Start Here](START_HERE.md), this FAQ, and the [Threat Model](THREAT_MOD
 You can also give an LLM a link to this repository. The repo ships [LLM context](llms.txt) and [advisors context](CONTEXT_FOR_ADVISORS.md) files on purpose. Those files are our design brief both for humans and for models: what this vault is, what it is not, and which comparisons are wrong and why. These are fleshed out versions of the same arguments as provided in the rest of this open source documentation. An agent will be useful for parsing this context and answering design trade off or procedural questions.
 
 You can also open a GitHub issue. Search this FAQ and closed issues first.
+
+## Q: If I have a legacy yeti wallet do I need to upgrade to yeti-2.0?
+
+No you do not need to upgrade, but it will make using your vault much easier if you do. For Frequently asked questions on using a legacy Yeti 1.0 wallet, see the [Yeti-1.1 FAQ](https://github.com/bowlarbear/yeti-2.0/blob/main/yeti-1.1/FAQ.md). For the full spending guide see [Yeti-1.1 spending guide](https://github.com/bowlarbear/yeti-2.0/blob/main/yeti-1.1/1.1-spending-guide.md).
