@@ -7,7 +7,7 @@ Yeti 1 is a cold storage solution for bitcoin. A Yeti 1 wallet previously requir
 ## Does a user of a Yeti 1 wallet need to "upgrade" to a Yeti 2.0 wallet?
 
 This guide was not created as a result of any dire security faults found within Yeti 1. This guide was not written as a result of emergency
-or crisis. However, it is the opinion of the Maintainers that users of Yeti 1 **should** upgrade to a Yeti 2.0 wallet. These reasons are as follows:
+or crisis. You are not required to upgrade. However, it is the opinion of the Maintainers that users of Yeti 1 **should** upgrade to a Yeti 2.0 wallet. These reasons are as follows:
 
 1. The Yeti 1 software found at [yeticold](https://github.com/JWWeatherman/yeticold) will no longer be maintained. A smooth user experience cannot be guaranteed.
 
@@ -18,6 +18,8 @@ or crisis. However, it is the opinion of the Maintainers that users of Yeti 1 **
 4. Due to technical constraints at the time Yeti 1's software was written, change addresses were not written into the descriptor. For practical purposes this means that entire unspent transactions (UTXOs) have to be spent to move funds. For example, if you sent 1 BTC to a Yeti 1 wallet in one transaction, it would be impossible to spend 0.5 BTC. Nevertheless, there is a way for partial UTXOs to be spent, although it is outside the scope of this guide. Yeti 2.0 allows for partial UTXOs.
 
 5. As you will soon discover, spending from a Yeti 1 wallet is tedious. [Yeti 2.0](https://github.com/bowlarbear/yeti-2.0) is significantly simpler.
+
+[See this guide for spending from a legacy yeti wallet.](https://github.com/bowlarbear/yeti-2.0/blob/main/yeti-1.1/1.1-spending-guide.md)
 
 ## How does a Yeti 1 wallet work?
 
