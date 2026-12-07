@@ -218,6 +218,10 @@ If you have reason to believe that one of your backups has been tampered with, y
 
 One optional measure to help protect backups from physical damage is to keep each one in its own CD jewel case, and keeping each case inside of a padded envelope, for most situations this is likely unnecessary.
 
+## Q: What is the safest way to transfer addresses to yeti 2.0?
+
+Type them. Bitcoin addresses rely on extremely strong error detection via a checksum. If you make a mistake when typing an address the wallet will tell you it is invalid. Typing an address by hand is far safer than one might assume. 
+
 ## Q: Can I set up this vault with my own M of N scheme?
 
 A: This guide is free and open source. You can do whatever you want, and we can't stop you. Our recommendations are what they are, because our goal was to deliver an opinionated guide that doesn't shift the burden of considering key management design tradeoffs onto end users. As written, the guide instructs the user explicitly how to create and use a 3-of-7 scheme only.
